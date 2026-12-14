@@ -1,0 +1,55 @@
+:root {
+  --pink-ground: #fff7f9;
+  --pink-wash: #fde8ef;
+  --pink-surface: #fffcfd;
+  --pink-panel: #fdf0f4;
+  --pink-tint: #fae3ea;
+  --pink-border: #f0ccd7;
+  --pink-border-strong: #dfa6b7;
+
+  --ink-primary: #3b1c27;
+  --ink-secondary: #6c4351;
+  --ink-muted: #986c7b;
+
+  --rose-accent: #b84a68;
+  --rose-accent-hover: #9d3a55;
+  --rose-focus: rgba(184, 74, 104, 0.2);
+
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink-primary);
+  background-color: var(--pink-ground);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--pink-ground);
+  color: var(--ink-primary);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}

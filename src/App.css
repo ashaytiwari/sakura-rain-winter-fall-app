@@ -1,0 +1,80 @@
+.season-switcher {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  z-index: 30;
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 999px;
+  gap: 4px;
+  backdrop-filter: blur(8px);
+}
+
+.season-switcher--sakura {
+  background-color: rgba(255, 250, 252, 0.88);
+  border: 1px solid #f0ccd7;
+  box-shadow: 0 6px 20px -8px rgba(130, 52, 77, 0.18);
+}
+
+.season-switcher--winter {
+  background-color: rgba(20, 30, 46, 0.86);
+  border: 1px solid #2a3e5b;
+  box-shadow: 0 8px 24px -8px rgba(3, 8, 16, 0.55);
+}
+
+.season-switcher--fall {
+  background-color: rgba(255, 252, 247, 0.9);
+  border: 1px solid #e5cfb6;
+  box-shadow: 0 6px 20px -8px rgba(84, 44, 18, 0.18);
+}
+
+.season-tab {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.season-switcher--sakura .season-tab {
+  color: #6c4351;
+}
+
+.season-switcher--sakura .season-tab.is-active {
+  background-color: #b84a68;
+  color: #ffffff;
+}
+
+.season-switcher--winter .season-tab {
+  color: #9cb2cc;
+}
+
+.season-switcher--winter .season-tab.is-active {
+  background-color: #7aa3cc;
+  color: #0c1420;
+  font-weight: 600;
+}
+
+.season-switcher--fall .season-tab {
+  color: #5f4635;
+}
+
+.season-switcher--fall .season-tab.is-active {
+  background-color: #b6532a;
+  color: #ffffff;
+}
+
+.season-tab:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .season-switcher {
+    top: 12px;
+    right: 12px;
+  }
+}
